@@ -1,9 +1,26 @@
 import { CalendarDays } from "lucide-react";
 import { useEffect, useState } from "react";
-import timeline from "./Timeline";
+
+interface TimelineEvent {
+  title: string;
+  date: string;
+  description: string;
+}
 
 const TimelineSection = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [timeline, setTimeline] = useState<TimelineEvent[]>([]);
+  
+  useEffect(() => {
+    const loadTimeline = async () => {
+      fetch("/timeline.json")
+        .then((res) => res.json())
+        .then((data) => {
+          setTimeline(data);
+        });
+    };
+    loadTimeline();
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -44,7 +61,8 @@ const TimelineSection = () => {
                 key={index}
                 className={`timeline-event relative pl-8 transition-opacity duration-300 ${
                   activeIndex === index ? "opacity-100" : "opacity-50"
-                }`}>
+                }`}
+              >
                 {/* Timeline dot */}
                 <div
                   className={`absolute left-[5px] top-[28px] w-[14px] h-[14px] rounded-full border-[3px] transition-all duration-300 ${
@@ -60,7 +78,8 @@ const TimelineSection = () => {
                     activeIndex === index
                       ? "border-pink-500/50 shadow-lg shadow-pink-500/10"
                       : "border-gray-800"
-                  }`}>
+                  }`}
+                >
                   <h3 className="text-xl font-semibold mb-2 text-pink-400">
                     {event.title}
                   </h3>

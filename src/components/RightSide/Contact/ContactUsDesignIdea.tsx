@@ -57,15 +57,15 @@ const ContactUsDesignIdea = () => {
         <div className="absolute inset-0 from-transparent to-[#2a2a2a] opacity-50"></div>
 
         <div className="max-w-4xl mx-auto relative z-10">
-          <h2 className="text-7xl font-bold text-center mb-6 bg-clip-text text-transparent text-white">
+          <h2 className=" text-4xl md:text-5xl font-bold text-center mb-6 bg-clip-text text-transparent text-white">
             Contact me
           </h2>
 
           <div className="grid md:grid-cols-2 gap-12 mt-1">
             {/* Contact Info */}
             <div className="space-y-6 order-2 md:order-1">
-              <h3 className="text-4xl text-slate-300 text-left font-semibold mb-6">
-                Send Us a Note and Initiate the Dialogue!
+              <h3 className="text-2xl  md:text-4xl text-slate-300 text-left font-semibold mb-6">
+                Send Me a Note and Initiate the Dialogue!
               </h3>
 
               <div className="space-y-4">
