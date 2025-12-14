@@ -14,8 +14,10 @@ import mysqlIcon from "../../../assets/imgs/mysql-original-wordmark.svg";
 import mongodbIcon from "../../../assets/imgs/mongodb-original-wordmark.svg";
 import typescriptIcon from "../../../assets/imgs/typescript-icon.svg";
 import cplusplusIcon from "../../../assets/imgs/c-plusplus.svg";
+import vueIcon from "../../../assets/imgs/Vue.svg";
 
 const skillsIcons = [
+  {name: "Vue", icon: vueIcon},
   { name: "React", icon: reactIcon },
   { name: "TypeScript", icon: typescriptIcon },
   { name: "JavaScript", icon: jsIcon },

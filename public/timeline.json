@@ -1,7 +1,12 @@
 [
   {
+    "title": "Frontend Engineer - Twenty Four Smart Technologies",
+    "date": "2025-05-01 - Present",
+    "description": "Contributed to developing and enhancing two major web platforms, including a service-based application and an eCommerce dashboard. Built scalable and responsive user interfaces using Next.js, React 17, Redux, RTK Query, WebSockets, React Hook Form, Zod, Material UI, Ant Design, and Tailwind CSS."
+  },
+  {
     "title": "Information Technology Institute Assiut (ITI)",
-    "date": "2024-11-01 - Present",
+    "date": "2024-11-01 - 2025-03-01",
     "description": "Currently undergoing training at the Information Technology Institute (ITI), focusing on the MEARN (MongoDB, Express.js, Angular, React, Node.js) stack. Developing skills in full-stack web development, working on hands-on projects, and gaining practical experience in modern web technologies."
   },
   {

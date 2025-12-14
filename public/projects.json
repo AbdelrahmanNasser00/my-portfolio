@@ -1,6 +1,41 @@
 [
   {
+    "id": 0,
+    "title": "Movies Light",
+    "description": "A scalable Vue 3 movie website with a feature-based architecture. Each feature is fully isolated with its own views, composables, services, and Pinia stores, improving maintainability and extensibility. The project separates UI, business logic, API services, and state management, using Pinia for client state and TanStack Vue Query for server state caching and performance optimization.",
+    "images": ["/projects/movie-light/1.png", "/projects/movie-light/2.png"],
+    "githubLink": "https://github.com/AbdelrahmanNasser00/movie-app",
+    "deploymentLink": "",
+    "skills": [
+      "Vue.js",
+      "Pinia",
+      "Tailwind CSS",
+      "Shadcn",
+      "TanStack Vue Query",
+      "axios"
+    ]
+  },
+  {
     "id": 1,
+    "title": "Cyper Study",
+    "description": "Full-stack e-learning platform with a modern React frontend (Tailwind CSS, Redux Toolkit Query) and a scalable backend using Node.js, Express, and Sequelize.",
+    "images": ["/projects/cyper-study/1.png"],
+    "githubLink": "https://github.com/AbdelrahmanNasser00/cyper-study-frontend",
+    "deploymentLink": "",
+    "skills": [
+      "React",
+      "Redux Toolkit",
+      "RTK Query",
+      "Tailwind CSS",
+      "Shadcn",
+      "Express.js",
+      "Node.js",
+      "JWT",
+      "MySQL"
+    ]
+  },
+  {
+    "id": 2,
     "title": "Book Store",
     "description": "Functional e-commerce app for books with an admin dashboard.",
     "images": [
@@ -30,7 +65,7 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Realtime Lecturing",
     "description": "Built a real-time lecturing app similar to Microsoft Teams with scheduling and notifications.",
     "images": [
@@ -41,7 +76,7 @@
       "/projects/realtime-lecturing/project2Image5.png",
       "/projects/realtime-lecturing/project2Image6.png"
     ],
-    "githubLink": "https://github.com/AbdelrahmanNasser00/Realtime-Lecturing-client",
+    "githubLink": "https://github.com/AbdelrahmanNasser00/Real-Time-Lecturing-Client",
     "deploymentLink": "https://realtime-lecturing.netlify.app/",
     "skills": [
       "React",
@@ -59,35 +94,21 @@
     ]
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Chatting Website",
     "description": "Developed a multi-user chat platform.",
-    "images": [
-      "/projects/chatting-website/project3Image.png"
-    ],
+    "images": ["/projects/chat-app/project3Image.png"],
     "githubLink": "https://github.com/AbdelrahmanNasser00/ChatApp",
     "deploymentLink": "https://chat-app-3tcu.onrender.com/",
-    "skills": [
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "MySQL",
-      "Socket.io"
-    ]
+    "skills": ["Node.js", "Express.js", "MongoDB", "MySQL", "Socket.io"]
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Simple TO-DO",
     "description": "",
-    "images": [
-      "/projects/simple-todo/project4Image.png"
-    ],
+    "images": ["/projects/todo/project4Image.png"],
     "githubLink": "https://github.com/AbdelrahmanNasser00/ToDoList",
     "deploymentLink": "https://letsdoiteg.netlify.app/",
-    "skills": [
-      "React",
-      "Redux",
-      "Material UI"
-    ]
+    "skills": ["React", "Redux", "Material UI"]
   }
 ]

@@ -22,24 +22,29 @@ const Summary = () => {
       );
     }
   }, []);
+
   return (
     <div ref={textRef}>
       <p className="mb-4 text-textColor text-xl">
-        As a Full-Stack Software Engineer, I specialize in building end-to-end
-        web applications using the MERN stack (MongoDB, Express.js, React,
-        Node.js), delivering robust and scalable solutions.
+        Frontend Developer with strong experience in building scalable and
+        maintainable web applications using{" "}
+        <span className="font-bold">React, Next.js, and Vue.js</span>.
       </p>
+
       <p className="mb-4 text-textColor text-xl">
-        My expertise spans both front-end and back-end development, with a focus
-        on creating responsive interfaces using{" "}
-        <span className="font-bold">React</span> and building reliable
-        server-side applications with{" "}
-        <span className="font-bold">Node.js, Express.js, and MongoDB</span>.
+        Skilled in modern state management with{" "}
+        <span className="font-bold">Redux, RTK Query, and Pinia</span>, and
+        implementing real-time features using{" "}
+        <span className="font-bold">WebSockets</span>. Focused on creating
+        responsive, performance-oriented user interfaces.
       </p>
+
       <p className="mb-4 text-textColor text-xl">
-        I am passionate about clean code architecture and staying current with
-        industry best practices to deliver high-quality applications that drive
-        business value.
+        Knowledgeable in backend technologies including{" "}
+        <span className="font-bold">Node.js and Express.js</span>, enabling
+        effective collaboration on full-stack systems. Passionate about clean
+        architecture, reusable components, and delivering production-ready
+        applications in Agile environments.
       </p>
     </div>
   );
