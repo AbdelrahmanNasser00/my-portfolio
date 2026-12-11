@@ -2,23 +2,39 @@
   {
     "id": 0,
     "title": "Movies Light",
-    "description": "A scalable Vue 3 movie website with a feature-based architecture. Each feature is fully isolated with its own views, composables, services, and Pinia stores, improving maintainability and extensibility. The project separates UI, business logic, API services, and state management, using Pinia for client state and TanStack Vue Query for server state caching and performance optimization.",
+    "subtitle": "Scalable Feature-Based Vue 3 Cinema Platform",
+    "category": "Frontend",
+    "featured": true,
+    "description": "A scalable Vue 3 movie discovery application engineered around a strict feature-based architecture. Each domain feature is isolated with its own views, composables, API services, and Pinia stores—cleanly separating UI, business logic, and state while pairing Pinia client state with TanStack Vue Query for intelligent server-state caching and smooth pagination.",
+    "highlights": [
+      "Modular feature-based folder architecture isolating views, composables, services, and Pinia stores per domain",
+      "Dual-layer state management combining Pinia for UI/client state and TanStack Vue Query for server caching & background refetching",
+      "Responsive dark-cinema interface crafted with Tailwind CSS and Shadcn Vue primitives"
+    ],
     "images": ["/projects/movie-light/1.png", "/projects/movie-light/2.png"],
     "githubLink": "https://github.com/AbdelrahmanNasser00/movie-app",
     "deploymentLink": "",
     "skills": [
       "Vue.js",
       "Pinia",
-      "Tailwind CSS",
-      "Shadcn",
       "TanStack Vue Query",
-      "axios"
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Axios"
     ]
   },
   {
     "id": 1,
     "title": "Cyper Study",
-    "description": "Full-stack e-learning platform with a modern React frontend (Tailwind CSS, Redux Toolkit Query) and a scalable backend using Node.js, Express, and Sequelize.",
+    "subtitle": "Full-Stack E-Learning & Course Management Platform",
+    "category": "Full-Stack",
+    "featured": true,
+    "description": "Full-stack e-learning platform with a modern React frontend (Tailwind CSS, Redux Toolkit & RTK Query) and a scalable Node.js, Express, and MySQL (Sequelize) backend—featuring role-based dashboards (student, instructor, admin), course management, cart, wishlist, reviews, and downloadable certificates.",
+    "highlights": [
+      "Role-based dashboards for students, instructors, and admins with JWT authentication and authorization",
+      "End-to-end learning & commerce flows: course management, shopping cart, wishlist, course reviews, and downloadable completion certificates",
+      "Declarative server-state caching with RTK Query paired with a relational MySQL + Sequelize backend"
+    ],
     "images": ["/projects/cyper-study/1.png"],
     "githubLink": "https://github.com/AbdelrahmanNasser00/cyper-study-frontend",
     "deploymentLink": "",
@@ -27,17 +43,26 @@
       "Redux Toolkit",
       "RTK Query",
       "Tailwind CSS",
-      "Shadcn",
-      "Express.js",
+      "Shadcn UI",
       "Node.js",
-      "JWT",
-      "MySQL"
+      "Express.js",
+      "MySQL",
+      "Sequelize",
+      "JWT"
     ]
   },
   {
     "id": 2,
     "title": "Book Store",
-    "description": "Functional e-commerce app for books with an admin dashboard.",
+    "subtitle": "MERN E-Commerce Bookstore & Admin Dashboard",
+    "category": "Full-Stack",
+    "featured": true,
+    "description": "End-to-end MERN stack e-commerce bookstore featuring catalog browsing, search & category filtering, cart and checkout workflows, JWT role-based authentication, and a comprehensive Admin Dashboard for managing inventory, categories, and customer orders.",
+    "highlights": [
+      "Dedicated Admin Dashboard for CRUD management of books, authors, stock levels, and user orders",
+      "End-to-end shopping experience with RTK Query caching, persistent cart state, and JWT-protected routes",
+      "RESTful Node.js + Express + MongoDB backend deployed alongside a live Netlify production frontend"
+    ],
     "images": [
       "/projects/book-store/project1Image.png",
       "/projects/book-store/project1Image2.png",
@@ -57,17 +82,25 @@
       "RTK Query",
       "Tailwind CSS",
       "Material UI",
+      "Node.js",
       "Express.js",
       "MongoDB",
-      "Node.js",
       "JWT",
-      "axios"
+      "Axios"
     ]
   },
   {
     "id": 3,
     "title": "Realtime Lecturing",
-    "description": "Built a real-time lecturing app similar to Microsoft Teams with scheduling and notifications.",
+    "subtitle": "WebRTC & Socket.io Virtual Classroom Platform",
+    "category": "Real-Time",
+    "featured": true,
+    "description": "Real-time virtual lecturing and collaboration platform inspired by Microsoft Teams, supporting live peer-to-peer video/audio classrooms via WebRTC, bidirectional room events & chat via Socket.io, session scheduling, and instant notifications.",
+    "highlights": [
+      "Low-latency peer-to-peer video, audio, and classroom presence powered by WebRTC and Socket.io signaling",
+      "Integrated lecture scheduling workflow with real-time attendee alerts and interactive session controls",
+      "Full-stack authentication and room persistence backed by Node.js, Express, MongoDB, and JWT"
+    ],
     "images": [
       "/projects/realtime-lecturing/project2Image.png",
       "/projects/realtime-lecturing/project2Image2.png",
@@ -81,31 +114,45 @@
     "skills": [
       "React",
       "Redux",
+      "WebRTC",
+      "Socket.io",
+      "Peer2Peer",
       "Material UI",
+      "Node.js",
       "Express.js",
       "MongoDB",
-      "Node.js",
-      "JWT",
-      "Socket.io",
-      "WebRTC",
-      "Peer2Peer",
-      "axios",
-      "sweetalert2"
+      "JWT"
     ]
   },
   {
     "id": 4,
     "title": "Chatting Website",
-    "description": "Developed a multi-user chat platform.",
+    "subtitle": "Multi-User Real-Time Messaging Application",
+    "category": "Real-Time",
+    "featured": false,
+    "description": "Multi-user real-time messaging platform supporting instant bidirectional communication, active user presence, and persistent conversation history powered by Socket.io, Node.js, Express.js, MongoDB, and MySQL.",
+    "highlights": [
+      "Event-driven WebSocket architecture with Socket.io rooms for instant message delivery and typing/presence updates",
+      "Hybrid persistence layer integrating MongoDB and MySQL behind an Express.js service layer",
+      "Live cloud deployment supporting concurrent multi-user chat sessions"
+    ],
     "images": ["/projects/chat-app/project3Image.png"],
     "githubLink": "https://github.com/AbdelrahmanNasser00/ChatApp",
     "deploymentLink": "https://chat-app-3tcu.onrender.com/",
-    "skills": ["Node.js", "Express.js", "MongoDB", "MySQL", "Socket.io"]
+    "skills": ["Node.js", "Express.js", "Socket.io", "MongoDB", "MySQL"]
   },
   {
     "id": 5,
     "title": "Simple TO-DO",
-    "description": "",
+    "subtitle": "Redux-Powered Productivity & Task Manager",
+    "category": "Frontend",
+    "featured": false,
+    "description": "Clean, responsive task management application built with React, Redux, and Material UI—enabling quick task creation, status toggling, completion filtering, and streamlined daily workflow organization.",
+    "highlights": [
+      "Predictable centralized state management with Redux actions and reducers",
+      "Polished responsive interface built with Material UI components",
+      "Deployed live on Netlify for instant browser access"
+    ],
     "images": ["/projects/todo/project4Image.png"],
     "githubLink": "https://github.com/AbdelrahmanNasser00/ToDoList",
     "deploymentLink": "https://letsdoiteg.netlify.app/",

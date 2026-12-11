@@ -1,62 +1,128 @@
 import React from "react";
-import BottomClouds from "./BottomClouds";
-import ContactUsDesignIdea from "./RightSide/Contact/ContactUsDesignIdea";
-import FooterClouds from "./FooterClouds";
-import { ArrowRight, Facebook, Github, Linkedin } from "lucide-react";
-const Footer: React.FC = () => {
-  return (
-    <footer className="w-full z-10 text-center bg-custom-gradient">
-      <div className="relative w-full flex flex-col justify-end items-center overflow-clip">
-        <BottomClouds />
-      </div>
-      <ContactUsDesignIdea />
-      <div className="flex w-full items-center mx-auto flex-col md:flex-row justify-center md:justify-between max-w-4xl">
-        <p className="md:text-base py-2 text-gray-100 text-sm md:font-normal font-light flex items-center gap-2 group">
-          Follow Me On Social Media
-          <span className="group-hover:translate-x-3 transition">
-            <ArrowRight />
-          </span>
-        </p>
+import {
+  ArrowUp,
+  Facebook,
+  FileText,
+  Github,
+  Linkedin,
+  Mail,
+  MessageCircle,
+} from "lucide-react";
+import { NAV_LINKS, PROFILE } from "@/data/portfolioData";
 
-        <div className="flex space-x-4">
-          <a
-            href="https://github.com/AbdelrahmanNasser00"
-            className="p-3 rounded-full bg-[#2a2a2a] hover:bg-gray-500/20 transition-colors">
-            <Github className="w-5 h-5 text-white" />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/abdelrahman-abdelnasser00/"
-            className="p-3 rounded-full bg-[#2a2a2a] hover:bg-purple-500/20 transition-colors">
-            <Linkedin className="w-5 h-5 text-purple-400" />
-          </a>
-          <a
-            href="https://www.facebook.com/profile.php?id=100003056910696"
-            className="p-3 rounded-full bg-[#2a2a2a] hover:bg-blue-500/20 transition-colors">
-            <Facebook className="w-5 h-5 text-blue-400" />
-          </a>
-          <a
-            href="https://wa.me/+201023013298"
-            className="p-3 rounded-full bg-[#2a2a2a] hover:bg-green-500/20 transition-colors">
-            <svg
-              stroke="currentColor"
-              fill="rgb(74 222 128)"
-              strokeWidth="0"
-              viewBox="0 0 448 512"
-              height="1.2em"
-              width="1.2em"
-              xmlns="http://www.w3.org/2000/svg">
-              <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
-            </svg>
-          </a>
+const Footer: React.FC = () => {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  return (
+    <footer className="relative border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-950/60 backdrop-blur-md">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-12">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+          {/* Brand & Tagline */}
+          <div className="space-y-2 max-w-md">
+            <div className="flex items-center gap-2.5">
+              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-indigo-600 text-white font-display font-bold text-xs">
+                AA
+              </div>
+              <span className="font-display font-bold text-base text-slate-900 dark:text-white">
+                {PROFILE.name}
+              </span>
+            </div>
+            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              Frontend Engineer crafting modular, high-performance web
+              applications with React, Next.js, Vue 3, and TypeScript.
+            </p>
+          </div>
+
+          {/* Quick Section Links */}
+          <nav
+            aria-label="Footer navigation"
+            className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-slate-600 dark:text-slate-400"
+          >
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.id}
+                href={link.href}
+                className="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
+              >
+                {link.label}
+              </a>
+            ))}
+            <a
+              href={PROFILE.cvHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-cyan-600 dark:text-cyan-400 font-semibold hover:underline"
+            >
+              <FileText className="h-3.5 w-3.5" />
+              <span>Resume</span>
+            </a>
+          </nav>
+        </div>
+
+        <div className="mt-8 pt-6 border-t border-slate-200/70 dark:border-slate-800/70 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-xs text-slate-500 dark:text-slate-400">
+            © {new Date().getFullYear()} {PROFILE.name}. All rights reserved.
+          </p>
+
+          <div className="flex items-center gap-2">
+            <a
+              href={PROFILE.githubHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
+            >
+              <Github className="h-4 w-4" />
+            </a>
+            <a
+              href={PROFILE.linkedinHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-sky-500/50 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"
+            >
+              <Linkedin className="h-4 w-4" />
+            </a>
+            <a
+              href={PROFILE.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+            >
+              <MessageCircle className="h-4 w-4" />
+            </a>
+            <a
+              href={PROFILE.facebookHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-blue-500/50 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            >
+              <Facebook className="h-4 w-4" />
+            </a>
+            <a
+              href={`mailto:${PROFILE.email}`}
+              aria-label="Send Email"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
+            >
+              <Mail className="h-4 w-4" />
+            </a>
+
+            <button
+              type="button"
+              onClick={scrollToTop}
+              aria-label="Scroll back to top"
+              title="Back to top"
+              className="ml-2 flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-indigo-600 text-white shadow-sm hover:opacity-90 transition-opacity"
+            >
+              <ArrowUp className="h-4 w-4" />
+            </button>
+          </div>
         </div>
       </div>
-      <div className="container bg-transparent mx-auto my-4">
-        <p className="text-sm text-gray-300">
-          © {new Date().getFullYear()} Abdelrahman Abdelnasser. All rights
-          reserved.
-        </p>
-      </div>
-      <FooterClouds />
     </footer>
   );
 };

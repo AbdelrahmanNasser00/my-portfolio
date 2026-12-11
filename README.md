@@ -1,51 +1,35 @@
-# React + TypeScript + Vite
+# Abdelrahman Abdelnasser — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal software engineering portfolio for **Abdelrahman Abdelnasser** (Frontend Engineer specializing in **React, Next.js, Vue 3, TypeScript**, modern state management, and real-time web applications).
 
-Currently, two official plugins are available:
+## Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Full-Width Architectural Layout**: Floating glass navigation bar with active section scroll-spy, scroll progress indicator, and responsive mobile drawer.
+- **Dark & Light Theme Engine**: Persistent theme switcher (`localStorage`) with zero-flash initial paint and dual-mode icon contrast handling.
+- **Hero & Bento Engineering Overview**: Highlights production frontend architecture, server/client state management, real-time WebRTC/WebSocket systems, and competitive programming foundation.
+- **Categorized Tech Stack**: Interactive filtering across *Frontend Core*, *State & Data*, *UI & Styling*, *Backend & Real-Time*, and *Tools & Languages*.
+- **Filterable Projects & Case-Study Lightbox**: Filter projects by category (*Full-Stack*, *Frontend*, *Real-Time*, *Live Demo*) or technology tag, and inspect full case studies with a keyboard-accessible multi-screenshot lightbox modal.
+- **Career & Education Timeline**: Structured history covering work experience, intensive full-stack training, university CS education, and ECPC competitive programming.
+- **Validated Contact Section**: Integrated with EmailJS alongside instant 1-click email copy and direct WhatsApp/phone/social links.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+- **Framework**: React 18 + TypeScript + Vite 6
+- **Styling**: Tailwind CSS + CSS Custom Properties
+- **Motion**: Framer Motion
+- **Icons**: Lucide React
+- **Contact**: EmailJS (`@emailjs/browser`)
 
-- Configure the top-level `parserOptions` property like this:
+## Getting Started
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+npm install
+npm run dev
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+### Build for Production
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
+```bash
+npm run build
+npm run preview
 ```
-# my-portfolio

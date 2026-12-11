@@ -1,22 +1,76 @@
 [
   {
-    "title": "Frontend Engineer - Twenty Four Smart Technologies",
-    "date": "2025-05-01 - Present",
-    "description": "Contributed to developing and enhancing two major web platforms, including a service-based application and an eCommerce dashboard. Built scalable and responsive user interfaces using Next.js, React 17, Redux, RTK Query, WebSockets, React Hook Form, Zod, Material UI, Ant Design, and Tailwind CSS."
+    "title": "Frontend Engineer",
+    "organization": "Dafa — Cairo, Egypt",
+    "type": "experience",
+    "current": true,
+    "date": "Jan 2026 – Present",
+    "description": "Leading the frontend restructuring and codebase optimization of Rox Custody using Vue 3, TypeScript, and PrimeVue—significantly enhancing overall code maintainability and scalability. Optimizing application performance and state management by refactoring complex logic, resolving critical memory leaks, and streamlining real-time data handling for a seamless user experience.",
+    "skills": [
+      "Vue.js 3",
+      "TypeScript",
+      "PrimeVue",
+      "State Management",
+      "Real-Time Data",
+      "Performance & Memory Optimization"
+    ]
   },
   {
-    "title": "Information Technology Institute Assiut (ITI)",
-    "date": "2024-11-01 - 2025-03-01",
-    "description": "Currently undergoing training at the Information Technology Institute (ITI), focusing on the MEARN (MongoDB, Express.js, Angular, React, Node.js) stack. Developing skills in full-stack web development, working on hands-on projects, and gaining practical experience in modern web technologies."
+    "title": "Frontend Engineer",
+    "organization": "Twenty Four Smart Technologies — Cairo, Egypt",
+    "type": "experience",
+    "current": false,
+    "date": "Mar 2025 – Dec 2025",
+    "description": "Contributed to a service-based platform, building scalable features using Next.js, Redux Toolkit, RTK Query, React Hook Form, Material UI, and Tailwind CSS. Enhanced an e-commerce operations dashboard by resolving critical bugs and upgrading UI workflows using React 17, Redux, and Ant Design.",
+    "skills": [
+      "Next.js",
+      "React 17",
+      "Redux Toolkit",
+      "RTK Query",
+      "React Hook Form",
+      "Material UI",
+      "Ant Design",
+      "Tailwind CSS"
+    ]
   },
   {
-    "title": "Egyptian Collegiate Programming Contest ECPC",
-    "date": "2022-08-25",
-    "description": "Took part in the Egyptian Collegiate Programming Contest (ICPC), solving algorithmic challenges under time constraints. Improved coding efficiency, logical reasoning, and collaboration skills while competing against top programmers."
+    "title": "Full-Stack Web Development Trainee (MEARN Track)",
+    "organization": "Information Technology Institute (ITI) — Assiut",
+    "type": "training",
+    "current": false,
+    "date": "Nov 2024 – Mar 2025",
+    "description": "Completed an intensive full-stack software engineering program specializing in the MEARN stack (MongoDB, Express.js, Angular, React, Node.js). Built production-style full-stack applications, RESTful APIs, and collaborative Agile team projects.",
+    "skills": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "REST APIs"
+    ]
   },
   {
-    "title": "FCI Assiut University - Computer Science Department",
-    "date": "2020-09-01 - 2024-06-01",
-    "description": "Studied Computer Science at FCI Assiut University, building a strong foundation in algorithms, data structures, databases, and software engineering principles. Worked on multiple academic and practical projects."
+    "title": "Bachelor of Computers & Information — Computer Science (GPA: 3.06/4.0)",
+    "organization": "Assiut University",
+    "type": "education",
+    "current": false,
+    "date": "Sep 2020 – May 2024",
+    "description": "Graduated from the Computer Science Department (GPA: 3.06/4.0) with a strong foundation in algorithms, data structures, relational databases, OOP, and software engineering principles.",
+    "skills": [
+      "Computer Science",
+      "Algorithms",
+      "Data Structures",
+      "Databases",
+      "Java & C++"
+    ]
+  },
+  {
+    "title": "Competitive Programmer — 800+ Problems Solved & ECPC 2022",
+    "organization": "Codeforces, LeetCode & Egyptian Collegiate Programming Contest",
+    "type": "achievement",
+    "current": false,
+    "date": "2022 – Present",
+    "description": "Solved over 800 algorithmic and data-structure problems across Codeforces, LeetCode, and online judges, and competed in the 2022 Egyptian Collegiate Programming Contest (ECPC) under strict time and memory constraints.",
+    "skills": ["C++", "800+ Problems", "Codeforces", "LeetCode", "ECPC 2022"]
   }
 ]
