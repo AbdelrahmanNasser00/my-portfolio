@@ -1,21 +1,18 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
+import { AlertCircle, Check, CheckCircle2, Loader2 } from "lucide-react";
 import {
-  AlertCircle,
-  Check,
-  CheckCircle2,
-  Copy,
-  Facebook,
-  Github,
-  Linkedin,
-  Loader2,
-  Mail,
-  MapPin,
-  MessageCircle,
-  Phone,
-  Send,
-} from "lucide-react";
+  AnimatedCopy,
+  AnimatedFacebook,
+  AnimatedGithub,
+  AnimatedLinkedin,
+  AnimatedMail,
+  AnimatedMapPin,
+  AnimatedMessageCircle,
+  AnimatedPhone,
+  AnimatedSend,
+} from "@/components/ui/AnimatedIcons";
 import { PROFILE } from "@/data/portfolioData";
 
 interface FormState {
@@ -144,8 +141,8 @@ const ContactSection: React.FC = () => {
                   href={`mailto:${PROFILE.email}`}
                   className="flex items-center gap-3.5 min-w-0 group"
                 >
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400">
-                    <Mail className="h-5 w-5" />
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 group-hover:scale-105 transition-transform">
+                    <AnimatedMail className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <p className="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -172,7 +169,7 @@ const ContactSection: React.FC = () => {
                     </>
                   ) : (
                     <>
-                      <Copy className="h-3.5 w-3.5" />
+                      <AnimatedCopy className="h-3.5 w-3.5" />
                       <span>Copy</span>
                     </>
                   )}
@@ -185,8 +182,8 @@ const ContactSection: React.FC = () => {
                   href={PROFILE.phoneHref}
                   className="flex items-center gap-3.5 min-w-0 group"
                 >
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">
-                    <Phone className="h-5 w-5" />
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 group-hover:scale-105 transition-transform">
+                    <AnimatedPhone className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <p className="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -204,15 +201,18 @@ const ContactSection: React.FC = () => {
                   rel="noopener noreferrer"
                   className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 px-3 py-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/25 transition-colors"
                 >
-                  <MessageCircle className="h-3.5 w-3.5" />
+                  <AnimatedMessageCircle className="h-3.5 w-3.5" />
                   <span>Chat</span>
                 </a>
               </div>
 
               {/* Location Card */}
-              <div className="rounded-2xl glass-surface p-4 flex items-center gap-3.5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
-                  <MapPin className="h-5 w-5" />
+              <div
+                data-icon-trigger
+                className="rounded-2xl glass-surface p-4 flex items-center gap-3.5 group"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 group-hover:scale-105 transition-transform">
+                  <AnimatedMapPin className="h-5 w-5" />
                 </div>
                 <div>
                   <p className="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -237,7 +237,7 @@ const ContactSection: React.FC = () => {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl glass-surface glass-card-hover px-3.5 py-2.5 text-xs font-semibold text-slate-700 dark:text-slate-200"
                 >
-                  <Github className="h-4 w-4" />
+                  <AnimatedGithub className="h-4 w-4" />
                   <span>GitHub</span>
                 </a>
                 <a
@@ -246,7 +246,7 @@ const ContactSection: React.FC = () => {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl glass-surface glass-card-hover px-3.5 py-2.5 text-xs font-semibold text-slate-700 dark:text-slate-200"
                 >
-                  <Linkedin className="h-4 w-4 text-sky-600 dark:text-sky-400" />
+                  <AnimatedLinkedin className="h-4 w-4 text-sky-600 dark:text-sky-400" />
                   <span>LinkedIn</span>
                 </a>
                 <a
@@ -255,7 +255,7 @@ const ContactSection: React.FC = () => {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl glass-surface glass-card-hover px-3.5 py-2.5 text-xs font-semibold text-slate-700 dark:text-slate-200"
                 >
-                  <Facebook className="h-4 w-4 text-blue-600 dark:text-blue-400" />
+                  <AnimatedFacebook className="h-4 w-4 text-blue-600 dark:text-blue-400" />
                   <span>Facebook</span>
                 </a>
               </div>
@@ -386,7 +386,7 @@ const ContactSection: React.FC = () => {
                 ) : (
                   <>
                     <span>Send Message</span>
-                    <Send className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
+                    <AnimatedSend className="h-4 w-4" />
                   </>
                 )}
               </button>

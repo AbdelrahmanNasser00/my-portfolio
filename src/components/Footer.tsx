@@ -1,13 +1,13 @@
 import React from "react";
 import {
-  ArrowUp,
-  Facebook,
-  FileText,
-  Github,
-  Linkedin,
-  Mail,
-  MessageCircle,
-} from "lucide-react";
+  AnimatedArrowUp,
+  AnimatedFacebook,
+  AnimatedFileText,
+  AnimatedGithub,
+  AnimatedLinkedin,
+  AnimatedMail,
+  AnimatedMessageCircle,
+} from "@/components/ui/AnimatedIcons";
 import { NAV_LINKS, PROFILE } from "@/data/portfolioData";
 
 const Footer: React.FC = () => {
@@ -31,7 +31,7 @@ const Footer: React.FC = () => {
             </div>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               Frontend Engineer crafting modular, high-performance web
-              applications with React, Next.js, Vue 3, and TypeScript.
+              applications with Vue 3, React, Next.js, and TypeScript.
             </p>
           </div>
 
@@ -55,7 +55,7 @@ const Footer: React.FC = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-cyan-600 dark:text-cyan-400 font-semibold hover:underline"
             >
-              <FileText className="h-3.5 w-3.5" />
+              <AnimatedFileText className="h-3.5 w-3.5" />
               <span>Resume</span>
             </a>
           </nav>
@@ -74,7 +74,7 @@ const Footer: React.FC = () => {
               aria-label="GitHub"
               className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
             >
-              <Github className="h-4 w-4" />
+              <AnimatedGithub className="h-4 w-4" />
             </a>
             <a
               href={PROFILE.linkedinHref}
@@ -83,7 +83,7 @@ const Footer: React.FC = () => {
               aria-label="LinkedIn"
               className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-sky-500/50 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"
             >
-              <Linkedin className="h-4 w-4" />
+              <AnimatedLinkedin className="h-4 w-4" />
             </a>
             <a
               href={PROFILE.whatsappHref}
@@ -92,7 +92,7 @@ const Footer: React.FC = () => {
               aria-label="WhatsApp"
               className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
             >
-              <MessageCircle className="h-4 w-4" />
+              <AnimatedMessageCircle className="h-4 w-4" />
             </a>
             <a
               href={PROFILE.facebookHref}
@@ -101,14 +101,14 @@ const Footer: React.FC = () => {
               aria-label="Facebook"
               className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-blue-500/50 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
             >
-              <Facebook className="h-4 w-4" />
+              <AnimatedFacebook className="h-4 w-4" />
             </a>
             <a
               href={`mailto:${PROFILE.email}`}
               aria-label="Send Email"
               className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
             >
-              <Mail className="h-4 w-4" />
+              <AnimatedMail className="h-4 w-4" />
             </a>
 
             <button
@@ -118,7 +118,7 @@ const Footer: React.FC = () => {
               title="Back to top"
               className="ml-2 flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-indigo-600 text-white shadow-sm hover:opacity-90 transition-opacity"
             >
-              <ArrowUp className="h-4 w-4" />
+              <AnimatedArrowUp className="h-4 w-4" />
             </button>
           </div>
         </div>

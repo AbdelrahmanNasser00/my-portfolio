@@ -1,17 +1,17 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import { Check } from "lucide-react";
 import {
-  ArrowUpRight,
-  Briefcase,
-  Check,
-  Copy,
-  FileText,
-  FolderGit2,
-  Github,
-  Linkedin,
-  MapPin,
-  MessageCircle,
-} from "lucide-react";
+  AnimatedArrowUpRight,
+  AnimatedBriefcase,
+  AnimatedCopy,
+  AnimatedFileText,
+  AnimatedFolderGit,
+  AnimatedGithub,
+  AnimatedLinkedin,
+  AnimatedMapPin,
+  AnimatedMessageCircle,
+} from "@/components/ui/AnimatedIcons";
 import { HERO_STATS, PROFILE } from "@/data/portfolioData";
 
 const HeroSection: React.FC = () => {
@@ -91,7 +91,7 @@ const HeroSection: React.FC = () => {
                 href="#projects"
                 className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/20 transition-all hover:-translate-y-0.5"
               >
-                <FolderGit2 className="h-4 w-4" />
+                <AnimatedFolderGit className="h-4 w-4" />
                 <span>Explore Projects</span>
               </a>
 
@@ -101,9 +101,9 @@ const HeroSection: React.FC = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl glass-surface glass-card-hover px-5 py-3 text-sm font-semibold text-slate-800 dark:text-slate-100"
               >
-                <FileText className="h-4 w-4 text-cyan-600 dark:text-cyan-400" />
+                <AnimatedFileText className="h-4 w-4 text-cyan-600 dark:text-cyan-400" />
                 <span>Download CV</span>
-                <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
+                <AnimatedArrowUpRight className="h-3.5 w-3.5 opacity-70" />
               </a>
 
               <button
@@ -120,7 +120,7 @@ const HeroSection: React.FC = () => {
                   </>
                 ) : (
                   <>
-                    <Copy className="h-4 w-4 text-slate-400" />
+                    <AnimatedCopy className="h-4 w-4 text-slate-400" />
                     <span>{PROFILE.email}</span>
                   </>
                 )}
@@ -137,7 +137,7 @@ const HeroSection: React.FC = () => {
                   aria-label="GitHub Profile"
                   className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/70 px-3 py-2 text-slate-700 dark:text-slate-300 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors font-medium"
                 >
-                  <Github className="h-4 w-4" />
+                  <AnimatedGithub className="h-4 w-4" />
                   <span>GitHub</span>
                 </a>
                 <a
@@ -147,7 +147,7 @@ const HeroSection: React.FC = () => {
                   aria-label="LinkedIn Profile"
                   className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/70 px-3 py-2 text-slate-700 dark:text-slate-300 hover:border-indigo-500/50 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors font-medium"
                 >
-                  <Linkedin className="h-4 w-4" />
+                  <AnimatedLinkedin className="h-4 w-4" />
                   <span>LinkedIn</span>
                 </a>
                 <a
@@ -157,15 +157,18 @@ const HeroSection: React.FC = () => {
                   aria-label="WhatsApp Chat"
                   className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/70 px-3 py-2 text-slate-700 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors font-medium"
                 >
-                  <MessageCircle className="h-4 w-4" />
+                  <AnimatedMessageCircle className="h-4 w-4" />
                   <span>WhatsApp</span>
                 </a>
               </div>
 
               <span className="hidden sm:inline-block h-4 w-px bg-slate-300 dark:bg-slate-800" />
 
-              <div className="inline-flex items-center gap-1.5 font-mono">
-                <MapPin className="h-3.5 w-3.5 text-cyan-600 dark:text-cyan-400" />
+              <div
+                data-icon-trigger
+                className="inline-flex items-center gap-1.5 font-mono cursor-default"
+              >
+                <AnimatedMapPin className="h-3.5 w-3.5 text-cyan-600 dark:text-cyan-400" />
                 <span>{PROFILE.location}</span>
               </div>
             </div>
@@ -222,10 +225,13 @@ const HeroSection: React.FC = () => {
                   </div>
 
                   {/* Role & Current Company Spotlight */}
-                  <div className="mt-6 w-full rounded-2xl bg-slate-100/80 dark:bg-slate-800/55 border border-slate-200/80 dark:border-slate-700/60 p-3.5">
+                  <div
+                    data-icon-trigger
+                    className="mt-6 w-full rounded-2xl bg-slate-100/80 dark:bg-slate-800/55 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/40 transition-colors p-3.5"
+                  >
                     <div className="flex items-start gap-3">
                       <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400">
-                        <Briefcase className="h-4 w-4" />
+                        <AnimatedBriefcase className="h-4 w-4" />
                       </div>
                       <div className="min-w-0">
                         <div className="flex items-center gap-2">

@@ -4,13 +4,15 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
-  ExternalLink,
-  Github,
-  Layers,
   Maximize2,
   Minimize2,
   X,
 } from "lucide-react";
+import {
+  AnimatedExternalLink,
+  AnimatedGithub,
+  AnimatedLayers,
+} from "@/components/ui/AnimatedIcons";
 import { ProjectItem } from "@/data/portfolioData";
 
 interface ProjectModalProps {
@@ -238,7 +240,7 @@ const ProjectModal: React.FC<ProjectModalProps> = ({
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 px-4 py-2.5 text-xs font-semibold text-white shadow-md shadow-cyan-500/20 transition-all"
                         >
-                          <ExternalLink className="h-3.5 w-3.5" />
+                          <AnimatedExternalLink className="h-3.5 w-3.5" />
                           <span>Live Demo</span>
                         </a>
                       )}
@@ -248,7 +250,7 @@ const ProjectModal: React.FC<ProjectModalProps> = ({
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 hover:border-cyan-500/50 px-4 py-2.5 text-xs font-semibold text-slate-800 dark:text-slate-100 transition-colors"
                       >
-                        <Github className="h-3.5 w-3.5" />
+                        <AnimatedGithub className="h-3.5 w-3.5" />
                         <span>View Source</span>
                       </a>
                     </div>
@@ -260,9 +262,12 @@ const ProjectModal: React.FC<ProjectModalProps> = ({
                   </p>
 
                   {/* Key Engineering Highlights */}
-                  <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5">
+                  <div
+                    data-icon-trigger
+                    className="rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5"
+                  >
                     <div className="flex items-center gap-2 mb-3">
-                      <Layers className="h-4 w-4 text-cyan-600 dark:text-cyan-400" />
+                      <AnimatedLayers className="h-4 w-4 text-cyan-600 dark:text-cyan-400" />
                       <h5 className="font-display text-sm font-bold text-slate-900 dark:text-white">
                         Architecture & Key Highlights
                       </h5>

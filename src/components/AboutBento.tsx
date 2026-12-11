@@ -1,13 +1,13 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import {
-  ArrowRight,
-  Cpu,
-  Database,
-  Layers,
-  Radio,
-  Trophy,
-} from "lucide-react";
+  AnimatedCpu,
+  AnimatedDatabase,
+  AnimatedLayers,
+  AnimatedRadio,
+  AnimatedTrophy,
+} from "@/components/ui/AnimatedIcons";
 
 const ARCHITECTURE_LAYERS = [
   "UI Primitives & Design Systems",
@@ -46,8 +46,11 @@ const AboutBento: React.FC = () => {
             className="md:col-span-7 rounded-3xl glass-surface glass-card-hover p-6 sm:p-8 flex flex-col justify-between"
           >
             <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 mb-5">
-                <Layers className="h-5 w-5" />
+              <div
+                data-icon-trigger
+                className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 mb-5 hover:scale-110 hover:bg-cyan-500/25 transition-all cursor-pointer"
+              >
+                <AnimatedLayers className="h-5 w-5" />
               </div>
               <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
                 Feature-Based & Scalable Frontend Systems
@@ -99,8 +102,11 @@ const AboutBento: React.FC = () => {
             className="md:col-span-5 rounded-3xl glass-surface glass-card-hover p-6 sm:p-8 flex flex-col justify-between"
           >
             <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 mb-5">
-                <Database className="h-5 w-5" />
+              <div
+                data-icon-trigger
+                className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 mb-5 hover:scale-110 hover:bg-indigo-500/25 transition-all cursor-pointer"
+              >
+                <AnimatedDatabase className="h-5 w-5" />
               </div>
               <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white">
                 Modern State & Server Caching
@@ -147,8 +153,11 @@ const AboutBento: React.FC = () => {
             className="md:col-span-5 rounded-3xl glass-surface glass-card-hover p-6 sm:p-8 flex flex-col justify-between"
           >
             <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 mb-5">
-                <Radio className="h-5 w-5" />
+              <div
+                data-icon-trigger
+                className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 mb-5 hover:scale-110 hover:bg-emerald-500/25 transition-all cursor-pointer"
+              >
+                <AnimatedRadio className="h-5 w-5" />
               </div>
               <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white">
                 Real-Time & Full-Stack Collaboration
@@ -197,11 +206,17 @@ const AboutBento: React.FC = () => {
           >
             <div>
               <div className="flex items-center gap-3 mb-5">
-                <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400">
-                  <Trophy className="h-5 w-5" />
+                <div
+                  data-icon-trigger
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 hover:scale-110 hover:bg-amber-500/25 transition-all cursor-pointer"
+                >
+                  <AnimatedTrophy className="h-5 w-5" />
                 </div>
-                <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-sky-500/15 text-sky-600 dark:text-sky-400">
-                  <Cpu className="h-5 w-5" />
+                <div
+                  data-icon-trigger
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-sky-500/15 text-sky-600 dark:text-sky-400 hover:scale-110 hover:bg-sky-500/25 transition-all cursor-pointer"
+                >
+                  <AnimatedCpu className="h-5 w-5" />
                 </div>
               </div>
               <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">

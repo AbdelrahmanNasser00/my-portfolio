@@ -1,15 +1,14 @@
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
+import { Menu, X } from "lucide-react";
 import {
-  FileText,
-  Github,
-  Linkedin,
-  Menu,
-  Moon,
-  Sparkles,
-  Sun,
-  X,
-} from "lucide-react";
+  AnimatedFileText,
+  AnimatedGithub,
+  AnimatedLinkedin,
+  AnimatedMoon,
+  AnimatedSparkles,
+  AnimatedSun,
+} from "@/components/ui/AnimatedIcons";
 import { NAV_LINKS, PROFILE } from "@/data/portfolioData";
 import { Theme } from "@/hooks/useTheme";
 
@@ -162,7 +161,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                       exit={{ rotate: 60, opacity: 0, scale: 0.7 }}
                       transition={{ duration: 0.18 }}
                     >
-                      <Sun className="h-4 w-4 text-amber-400" />
+                      <AnimatedSun className="h-4 w-4 text-amber-400" />
                     </motion.span>
                   ) : (
                     <motion.span
@@ -172,7 +171,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                       exit={{ rotate: -60, opacity: 0, scale: 0.7 }}
                       transition={{ duration: 0.18 }}
                     >
-                      <Moon className="h-4 w-4 text-indigo-600" />
+                      <AnimatedMoon className="h-4 w-4 text-indigo-600" />
                     </motion.span>
                   )}
                 </AnimatePresence>
@@ -184,7 +183,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                 rel="noopener noreferrer"
                 className="hidden sm:inline-flex items-center gap-1.5 h-9 px-3.5 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-slate-100/70 dark:bg-slate-800/60 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-cyan-500/50 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors"
               >
-                <FileText className="h-3.5 w-3.5" />
+                <AnimatedFileText className="h-3.5 w-3.5" />
                 <span>Resume</span>
               </a>
 
@@ -193,7 +192,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                 onClick={() => handleNavClick("contact")}
                 className="hidden md:inline-flex items-center gap-1.5 h-9 px-4 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-white text-xs font-semibold shadow-md shadow-cyan-500/20 transition-all"
               >
-                <Sparkles className="h-3.5 w-3.5" />
+                <AnimatedSparkles className="h-3.5 w-3.5" />
                 <span>Let's Talk</span>
               </a>
 
@@ -255,7 +254,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                         aria-label="GitHub"
                         className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
                       >
-                        <Github className="h-4 w-4" />
+                        <AnimatedGithub className="h-4 w-4" />
                       </a>
                       <a
                         href={PROFILE.linkedinHref}
@@ -264,7 +263,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                         aria-label="LinkedIn"
                         className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
                       >
-                        <Linkedin className="h-4 w-4" />
+                        <AnimatedLinkedin className="h-4 w-4" />
                       </a>
                     </div>
 
@@ -275,7 +274,7 @@ const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200"
                       >
-                        <FileText className="h-3.5 w-3.5" />
+                        <AnimatedFileText className="h-3.5 w-3.5" />
                         <span>Download CV</span>
                       </a>
                       <a

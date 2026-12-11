@@ -1,12 +1,12 @@
 import React from "react";
 import { motion } from "framer-motion";
 import {
-  Briefcase,
-  Calendar,
-  Code2,
-  GraduationCap,
-  Trophy,
-} from "lucide-react";
+  AnimatedBriefcase,
+  AnimatedCalendar,
+  AnimatedCode2,
+  AnimatedGraduationCap,
+  AnimatedTrophy,
+} from "@/components/ui/AnimatedIcons";
 import { TIMELINE_ITEMS, TimelineType } from "@/data/portfolioData";
 
 const TYPE_META: Record<
@@ -21,7 +21,7 @@ const TYPE_META: Record<
 > = {
   experience: {
     label: "Work Experience",
-    icon: Briefcase,
+    icon: AnimatedBriefcase,
     badgeClass:
       "bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border-cyan-500/30",
     iconBgClass: "bg-cyan-500",
@@ -29,7 +29,7 @@ const TYPE_META: Record<
   },
   training: {
     label: "Intensive Scholarship",
-    icon: Code2,
+    icon: AnimatedCode2,
     badgeClass:
       "bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30",
     iconBgClass: "bg-indigo-500",
@@ -37,7 +37,7 @@ const TYPE_META: Record<
   },
   education: {
     label: "University Degree",
-    icon: GraduationCap,
+    icon: AnimatedGraduationCap,
     badgeClass:
       "bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/30",
     iconBgClass: "bg-sky-500",
@@ -45,7 +45,7 @@ const TYPE_META: Record<
   },
   achievement: {
     label: "Competitive Programming",
-    icon: Trophy,
+    icon: AnimatedTrophy,
     badgeClass:
       "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30",
     iconBgClass: "bg-amber-500",
@@ -92,7 +92,8 @@ const ExperienceTimeline: React.FC = () => {
                 >
                   {/* Node Indicator */}
                   <div
-                    className={`absolute -left-6 sm:-left-10 top-6 flex h-6 w-6 sm:h-10 sm:w-10 items-center justify-center rounded-full glass-surface ring-4 ${meta.ringClass}`}
+                    data-icon-trigger
+                    className={`absolute -left-6 sm:-left-10 top-6 flex h-6 w-6 sm:h-10 sm:w-10 items-center justify-center rounded-full glass-surface ring-4 hover:scale-110 transition-transform cursor-pointer ${meta.ringClass}`}
                   >
                     <span
                       className={`hidden sm:flex h-7 w-7 items-center justify-center rounded-full text-white ${meta.iconBgClass}`}
@@ -115,9 +116,10 @@ const ExperienceTimeline: React.FC = () => {
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                       <div className="flex flex-wrap items-center gap-2">
                         <span
-                          className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-semibold ${meta.badgeClass}`}
+                          data-icon-trigger
+                          className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-semibold cursor-default ${meta.badgeClass}`}
                         >
-                          <Icon className="h-3 w-3 sm:hidden" />
+                          <Icon className="h-3 w-3" />
                           {meta.label}
                         </span>
 
@@ -129,8 +131,11 @@ const ExperienceTimeline: React.FC = () => {
                         )}
                       </div>
 
-                      <div className="inline-flex items-center gap-1.5 font-mono text-xs text-slate-500 dark:text-slate-400">
-                        <Calendar className="h-3.5 w-3.5 text-cyan-600 dark:text-cyan-400" />
+                      <div
+                        data-icon-trigger
+                        className="inline-flex items-center gap-1.5 font-mono text-xs text-slate-500 dark:text-slate-400 cursor-default"
+                      >
+                        <AnimatedCalendar className="h-3.5 w-3.5 text-cyan-600 dark:text-cyan-400" />
                         <span>{item.date}</span>
                       </div>
                     </div>
